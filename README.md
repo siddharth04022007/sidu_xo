@@ -1,1 +1,1 @@
-# sidu_xo
+# sidu_xo  the xo team
